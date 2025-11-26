@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>카페24 송년회 회식 투표</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="https://via.placeholder.com/120x40/0066cc/ffffff?text=CAFE24" alt="카페24 로고">
+            </div>
+            <h1>2024 송년회 회식 투표</h1>
+            <p>올해 마지막 회식 장소를 함께 정해주세요!</p>
+        </header>
+
+        <main class="main">
+            <div class="voting-section">
+                <h2>회식 장소를 선택해주세요</h2>
+                <form id="votingForm" class="voting-form">
+                    <div class="restaurant-options">
+                        <div class="restaurant-card">
+                            <input type="radio" id="korean" name="restaurant" value="한식당">
+                            <label for="korean" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=1" alt="한식당">
+                                <div class="restaurant-info">
+                                    <h3>전통 한식당</h3>
+                                    <p>정갈한 한식 코스요리</p>
+                                    <span class="price">1인 35,000원</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="restaurant-card">
+                            <input type="radio" id="italian" name="restaurant" value="이탈리안">
+                            <label for="italian" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=2" alt="이탈리안">
+                                <div class="restaurant-info">
+                                    <h3>이탈리안 레스토랑</h3>
+                                    <p>파스타와 피자 코스</p>
+                                    <span class="price">1인 40,000원</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="restaurant-card">
+                            <input type="radio" id="japanese" name="restaurant" value="일식당">
+                            <label for="japanese" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=3" alt="일식당">
+                                <div class="restaurant-info">
+                                    <h3>고급 일식당</h3>
+                                    <p>신선한 회와 스시</p>
+                                    <span class="price">1인 45,000원</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="restaurant-card">
+                            <input type="radio" id="chinese" name="restaurant" value="중식당">
+                            <label for="chinese" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=4" alt="중식당">
+                                <div class="restaurant-info">
+                                    <h3>중화요리 전문점</h3>
+                                    <p>코스 중화요리</p>
+                                    <span class="price">1인 38,000원</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="restaurant-card">
+                            <input type="radio" id="buffet" name="restaurant" value="뷔페">
+                            <label for="buffet" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=5" alt="뷔페">
+                                <div class="restaurant-info">
+                                    <h3>호텔 뷔페</h3>
+                                    <p>다양한 음식 무제한</p>
+                                    <span class="price">1인 50,000원</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="restaurant-card">
+                            <input type="radio" id="bbq" name="restaurant" value="고기집">
+                            <label for="bbq" class="restaurant-label">
+                                <img src="https://picsum.photos/300/200?random=6" alt="고기집">
+                                <div class="restaurant-info">
+                                    <h3>프리미엄 고기집</h3>
+                                    <p>한우와 돼지갈비</p>
+                                    <span class="price">1인 42,000원</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="user-info">
+                        <input type="text" id="voterName" placeholder="이름을 입력해주세요" required>
+                        <input type="text" id="department" placeholder="부서명을 입력해주세요" required>
+                    </div>
+
+                    <button type="submit" class="vote-btn">투표하기</button>
+                </form>
+            </div>
+
+            <div class="results-section">
+                <h2>실시간 투표 현황</h2>
+                <div class="results-container" id="resultsContainer">
+                    <div class="result-item">
+                        <span class="restaurant-name">한식당</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="한식당" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="restaurant-name">이탈리안</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="이탈리안" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="restaurant-name">일식당</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="일식당" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="restaurant-name">중식당</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="중식당" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="restaurant-name">뷔페</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="뷔페" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="restaurant-name">고기집</span>
+                        <div class="progress-bar">
+                            <div class="progress" data-restaurant="고기집" style="width: 0%"></div>
+                        </div>
+                        <span class="vote-count">0표</span>
+                    </div>
+                </div>
+                <div class="total-votes">
+                    총 투표수: <span id="totalVotes">0</span>표
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 카페24. 모든 권리 보유.</p>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>투표 완료!</h2>
+            <p id="modalMessage">투표해 주셔서 감사합니다.</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
